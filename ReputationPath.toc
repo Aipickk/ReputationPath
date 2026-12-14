@@ -1,0 +1,24 @@
+## Interface: 16001
+## Title: Reputation Path
+## Title-frFR: Chemin des réputations
+## Notes: Every WoW Forever reputation in one window: how to climb each faction, how many turn-ins or kills are left, and every reward with its vendor and zone.
+## Notes-frFR: Toutes les réputations de WoW Forever dans une fenêtre : comment monter chaque faction, combien de rendus ou de monstres il reste, et chaque récompense avec son vendeur et sa zone.
+## Author: Aipickk
+## Version: 1.0.0
+## Category: Quests & Leveling
+## Category-frFR: Quêtes et niveaux
+## IconTexture: Interface\AddOns\ReputationPath\Media\Logo
+## SavedVariables: ReputationPathDB
+## SavedVariablesPerCharacter: ReputationPathCharDB
+## AddonCompartmentFunc: ReputationPath_OnAddonCompartmentClick
+## X-Website: https://github.com/Aipickk/ReputationPath
+
+Locales\enUS.lua
+Locales\frFR.lua
+Data\Factions.lua
+Data\Npcs.lua
+Core.lua
+Prices.lua
+UI.lua
+Tracker.lua
+Options.lua
