@@ -8,6 +8,7 @@ English :
 - Argent Dawn insignia: the range of items needed, which drops as your standing rises.
 - Hand-ins already done once are left out of the tooltip.
 - New setting to turn these tooltip lines off. Nothing is added twice, and no price is added (Gold Rush already shows it).
+- What's new window: after each update, the changes open once at login (never in combat, nothing on a fresh install). "Don't show again" box, and /reppath news opens it again.
 
 Français :
 - Infobulles des objets : un objet à rendre pour de la réputation (sacs, banque, hôtel des ventes, liens du chat) affiche maintenant la faction, la réputation par objet ou par lot, le PNJ et la zone où le rendre, et ta réputation actuelle.
@@ -15,6 +16,7 @@ Français :
 - Insignes de l'Aube d'argent : le nombre d'objets demandé va de tant à tant, et baisse quand ta réputation monte.
 - Les rendus qui ne se font qu'une fois et sont déjà faits ne s'affichent plus dans l'infobulle.
 - Nouveau réglage pour désactiver ces lignes. Rien ne s'ajoute en double, et aucun prix n'est ajouté (Gold Rush l'affiche déjà).
+- Fenêtre des nouveautés : après chaque mise à jour, les changements s'ouvrent une fois à la connexion (jamais en combat, rien sur une installation neuve). Case « Ne plus afficher », et /reppath nouveautes la rouvre.
 
 ## 1.0.0
 

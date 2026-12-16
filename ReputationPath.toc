@@ -22,4 +22,5 @@ Prices.lua
 Tooltip.lua
 UI.lua
 Tracker.lua
+News.lua
 Options.lua

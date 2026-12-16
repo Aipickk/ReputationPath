@@ -115,7 +115,7 @@ L["OPT_CLASS_ONLY"] = "Récompenses : seulement ce que ma classe peut utiliser"
 L["OPT_TRACKER"] = "Afficher le suivi des factions épinglées"
 L["RESET_DONE"] = "Fenêtres remises à leur place de départ."
 L["COMBAT_LOCKED"] = "Impossible en combat."
-L["HELP"] = "/reppath ou /cheminrep : ouvrir ou fermer.  /reppath reset : remettre les fenêtres en place.  /reppath minicarte : afficher ou masquer le bouton de la minicarte."
+L["HELP"] = "/reppath ou /cheminrep : ouvrir ou fermer.  /reppath reset : remettre les fenêtres en place.  /reppath minicarte : afficher ou masquer le bouton de la minicarte.  /reppath nouveautes : les nouveautés."
 
 -- Argent
 L["GOLD_ABBR"] = "po"
@@ -143,3 +143,10 @@ L["TT_REP_RANGE"] = "+%s de réputation pour %d à %d"
 L["TT_REP_RANGE_COMBO1"] = "+%s de réputation pour %d à %d avec %d autre objet"
 L["TT_REP_RANGE_COMBO"] = "+%s de réputation pour %d à %d avec %d autres objets"
 L["TT_RANGE_NOTE"] = "Plus ta réputation est haute, moins il en faut."
+
+-- Fenêtre des nouveautés
+L["NEWS_VERSION"] = "Version %s"
+L["NEWS_SUB"] = "Les nouveautés de la version %s"
+L["NEWS_CLOSE"] = "Fermer"
+L["NEWS_MUTE"] = "Ne plus afficher après les mises à jour"
+L["OPT_NEWS"] = "Afficher les nouveautés une fois après chaque mise à jour"

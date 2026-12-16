@@ -27,7 +27,7 @@ local function obj()
   end
   return setmetatable(o, mt)
 end
-function CreateFrame() local f = obj(); f._shown = true; return f end
+function CreateFrame(_, name) local f = obj(); f._shown = true; if name then _G[name] = f end; return f end
 UIParent = obj(); Minimap = obj(); GameTooltip = obj(); DEFAULT_CHAT_FRAME = { AddMessage = function(_, m) print("CHAT", m) end }
 UISpecialFrames = {}
 SlashCmdList = {}
@@ -77,7 +77,7 @@ EVENT_FRAMES = {}
 ''')
 lua.globals().LOCALE = locale
 ns = lua.table()
-order = ["Locales/enUS.lua", "Locales/frFR.lua", "Data/Factions.lua", "Data/Npcs.lua", "Core.lua", "Prices.lua", "Tooltip.lua", "UI.lua", "Tracker.lua", "Options.lua"]
+order = ["Locales/enUS.lua", "Locales/frFR.lua", "Data/Factions.lua", "Data/Npcs.lua", "Core.lua", "Prices.lua", "Tooltip.lua", "UI.lua", "Tracker.lua", "News.lua", "Options.lua"]
 for f in order:
     chunk = lua.execute("return function(src, name) return assert(loadstring(src, name)) end")(open(root + "/" + f, encoding="utf-8").read(), "@" + f)
     chunk("ReputationPath", ns)
@@ -142,4 +142,30 @@ ns.AddTooltipLines(t, { id = 14047 }); assert(#t.lines == 0, "ligne en double")
 ns.db.tooltip = false
 local t2 = Tip(); ns.AddTooltipLines(t2, { id = 14047 }); assert(#t2.lines == 0)
 print("Infobulles OK")
+''')
+# Fenêtre des nouveautés
+lua.execute(r'''
+ns.VERSION = "1.1.0"
+-- installation neuve : rien
+ns.wasInstalled = false; ns.db.newsSeen = nil; ns.CheckNews()
+assert(ns.db.newsSeen == "1.1.0" and #AipickkNews.list == 0, "neuve")
+-- joueur venant de la 1.0.0 : la fenêtre passe dans la file
+ns.wasInstalled = true; ns.db.newsSeen = nil; ns.CheckNews()
+assert(#AipickkNews.list == 1, "file")
+local closed = false
+AipickkNews.list[1].open = (function(o) return function(done) o(function() closed = true; done() end) end end)(AipickkNews.list[1].open)
+AipickkNews.Next()
+assert(AipickkNews.busy, "ouverte")
+assert(ReputationPathNewsFrame:IsShown())
+ReputationPathNewsFrame:Hide(); ReputationPathNewsFrame:GetScript("OnHide")()
+assert(closed and not AipickkNews.busy, "fermée")
+-- déjà vue : rien
+ns.CheckNews(); assert(#AipickkNews.list == 0)
+-- deux addons : une seule fenêtre à la fois
+AipickkNews.Add("A", function(done) print("fenêtre A"); AipickkNews._doneA = done end)
+AipickkNews.Add("B", function(done) print("fenêtre B") end)
+AipickkNews.Next(); AipickkNews.Next()
+assert(#AipickkNews.list == 1, "B attend")
+SlashCmdList["REPUTATIONPATH"]("nouveautes")
+print("Nouveautés OK")
 ''')

@@ -24,6 +24,7 @@ Every reputation of **WoW: Forever** in one window: how to climb each faction, h
 - `/reppath` (or `/cheminrep`): open or close the window
 - `/reppath reset`: put the window and the tracker back at their starting place
 - `/reppath minimap`: show or hide the minimap button
+- `/reppath news`: what's new in this version (also opens once by itself after each update; can be turned off in the settings)
 
 Left click on the minimap button opens the window, right click opens the settings. The window and the tracker always reopen where you left them.
 
@@ -61,6 +62,7 @@ Toutes les réputations de **WoW: Forever** dans une fenêtre : comment monter c
 - `/reppath` (ou `/cheminrep`) : ouvrir ou fermer la fenêtre
 - `/reppath reset` : remettre la fenêtre et le suivi à leur place de départ
 - `/reppath minicarte` : afficher ou masquer le bouton de la minicarte
+- `/reppath nouveautes` : les nouveautés de cette version (s'ouvrent aussi toutes seules une fois après chaque mise à jour ; se désactive dans les réglages)
 
 Clic gauche sur le bouton de la minicarte : ouvrir la fenêtre ; clic droit : réglages. La fenêtre et le suivi se rouvrent toujours là où tu les as laissés.
 

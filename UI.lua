@@ -99,6 +99,8 @@ local function RedrawBurst()
     end
 end
 
+ns.RedrawBurst = RedrawBurst
+
 function ns.ThemeFont(fs, template)
     local _, size = fs:GetFont()
     SetFont(fs, size or 12, template == "GameFontNormalLarge")

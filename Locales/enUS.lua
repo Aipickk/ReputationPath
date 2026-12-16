@@ -114,7 +114,7 @@ L["OPT_CLASS_ONLY"] = "Rewards: only what my class can use"
 L["OPT_TRACKER"] = "Show the tracker of pinned factions"
 L["RESET_DONE"] = "Windows put back at their starting place."
 L["COMBAT_LOCKED"] = "Not possible in combat."
-L["HELP"] = "/reppath: open or close.  /reppath reset: put the windows back.  /reppath minimap: show or hide the minimap button."
+L["HELP"] = "/reppath: open or close.  /reppath reset: put the windows back.  /reppath minimap: show or hide the minimap button.  /reppath news: what's new."
 
 -- Money
 L["GOLD_ABBR"] = "g"
@@ -142,3 +142,10 @@ L["TT_REP_RANGE"] = "+%s reputation for %d to %d"
 L["TT_REP_RANGE_COMBO1"] = "+%s reputation for %d to %d with %d other item"
 L["TT_REP_RANGE_COMBO"] = "+%s reputation for %d to %d with %d other items"
 L["TT_RANGE_NOTE"] = "The higher your standing, the fewer items it takes."
+
+-- What's new window
+L["NEWS_VERSION"] = "Version %s"
+L["NEWS_SUB"] = "What's new in version %s"
+L["NEWS_CLOSE"] = "Close"
+L["NEWS_MUTE"] = "Don't show again after updates"
+L["OPT_NEWS"] = "Show what's new once after each update"

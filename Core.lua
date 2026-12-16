@@ -451,6 +451,7 @@ end
 ----------------------------------------------------------------------
 
 local function InitDB()
+    ns.wasInstalled = ReputationPathDB ~= nil
     ReputationPathDB = ReputationPathDB or {}
     ReputationPathCharDB = ReputationPathCharDB or {}
     ns.db, ns.charDB = ReputationPathDB, ReputationPathCharDB
@@ -575,6 +576,9 @@ eventFrame:SetScript("OnEvent", function(_, event, arg1, arg2)
             if ns.UpdateTracker then
                 ns.UpdateTracker()
             end
+            if ns.CheckNews then
+                ns.CheckNews()
+            end
         end)
     elseif event == "GET_ITEM_INFO_RECEIVED" or event == "ITEM_DATA_LOAD_RESULT" then
         local id = tonumber(arg1)
@@ -621,10 +625,15 @@ SlashCmdList["REPUTATIONPATH"] = function(msg)
         if ns.ResetTrackerPosition then
             ns.ResetTrackerPosition()
         end
+        if ns.ResetNewsPosition then
+            ns.ResetNewsPosition()
+        end
         ns.Print(L["RESET_DONE"])
     elseif msg == "minimap" or msg == "minicarte" then
         local m = ns.db.minimap or {}
         ns.SetMinimapButtonShown(m.hide == true)
+    elseif msg == "news" or msg == "nouveautes" or msg == "nouveautés" then
+        ns.ToggleNews()
     elseif msg == "help" or msg == "aide" or msg == "?" then
         ns.Print(L["HELP"])
     else
@@ -650,5 +659,6 @@ ns.OPTIONS = {
         { "OPT_TRACKER", function() return ns.db.tracker end,
             function(v) ns.db.tracker = v; if ns.UpdateTracker then ns.UpdateTracker() end end },
         { "OPT_TOOLTIP", function() return ns.db.tooltip end, function(v) ns.db.tooltip = v end },
+        { "OPT_NEWS", function() return not ns.db.newsOff end, function(v) ns.db.newsOff = not v end },
     },
 }
