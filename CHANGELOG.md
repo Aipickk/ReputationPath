@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.1.0
+
+English :
+- Item tooltips: an item handed in for reputation (bags, bank, auction house, chat links) now shows the faction, the reputation per item or per batch, the NPC and zone to hand it to, and your current standing.
+- The tooltip also tells how many hand-ins your bags and bank already allow, and the reputation they bring.
+- Argent Dawn insignia: the range of items needed, which drops as your standing rises.
+- Hand-ins already done once are left out of the tooltip.
+- New setting to turn these tooltip lines off. Nothing is added twice, and no price is added (Gold Rush already shows it).
+
+Français :
+- Infobulles des objets : un objet à rendre pour de la réputation (sacs, banque, hôtel des ventes, liens du chat) affiche maintenant la faction, la réputation par objet ou par lot, le PNJ et la zone où le rendre, et ta réputation actuelle.
+- L'infobulle dit aussi combien de rendus tes sacs et ta banque permettent déjà, et la réputation qu'ils rapportent.
+- Insignes de l'Aube d'argent : le nombre d'objets demandé va de tant à tant, et baisse quand ta réputation monte.
+- Les rendus qui ne se font qu'une fois et sont déjà faits ne s'affichent plus dans l'infobulle.
+- Nouveau réglage pour désactiver ces lignes. Rien ne s'ajoute en double, et aucun prix n'est ajouté (Gold Rush l'affiche déjà).
+
 ## 1.0.0
 
 English :

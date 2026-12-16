@@ -15,6 +15,7 @@ Every reputation of **WoW: Forever** in one window: how to climb each faction, h
 - **Rewards** by standing: the vendor and zone (click to put a waypoint), quest rewards, recipes marked "for your profession", and a filter to only show what your class can use.
 - **Goals**: pin up to 3 factions. They show in a small movable tracker, and every gain prints how much is left in the chat.
 - **Characters**: the reputations of all your characters side by side.
+- **Item tooltips**: hover an item handed in for reputation (bags, bank, auction house, chat links) to see the faction, the reputation it brings per item or per batch, the NPC and zone to hand it to, your current standing, and how many hand-ins you can already do. Can be turned off in the settings. No price is added (Gold Rush already shows it).
 - **With your other addons**: The Watchers open Raid Path, commerce factions point to the Camp tab of the profession assistants and Profession Path, auction house prices come from Gold Rush, Profession Path, Auctionator or TradeSkillMaster.
 - English and French.
 
@@ -51,6 +52,7 @@ Toutes les réputations de **WoW: Forever** dans une fenêtre : comment monter c
 - **Récompenses** par niveau : le vendeur et la zone (clic pour placer un repère), les récompenses de quête, les recettes marquées « pour ton métier », et un filtre pour ne voir que ce que ta classe peut utiliser.
 - **Objectifs** : épingle jusqu'à 3 factions. Elles s'affichent dans un petit suivi déplaçable, et chaque gain t'écrit dans le chat ce qu'il reste.
 - **Personnages** : les réputations de tous tes personnages côte à côte.
+- **Infobulles des objets** : survole un objet à rendre pour de la réputation (sacs, banque, hôtel des ventes, liens du chat) pour voir la faction, la réputation rapportée par objet ou par lot, le PNJ et la zone où le rendre, ta réputation actuelle, et combien de rendus tu peux déjà faire. Se désactive dans les réglages. Aucun prix n'est ajouté (Gold Rush l'affiche déjà).
 - **Avec tes autres addons** : les Guetteurs ouvrent Raid Path, les factions de commerce renvoient à l'onglet Camp des assistants de métier et de Profession Path, les prix de l'hôtel des ventes viennent de Gold Rush, Profession Path, Auctionator ou TradeSkillMaster.
 - Français et anglais.
 

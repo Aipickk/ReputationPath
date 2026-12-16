@@ -77,7 +77,7 @@ EVENT_FRAMES = {}
 ''')
 lua.globals().LOCALE = locale
 ns = lua.table()
-order = ["Locales/enUS.lua", "Locales/frFR.lua", "Data/Factions.lua", "Data/Npcs.lua", "Core.lua", "Prices.lua", "UI.lua", "Tracker.lua", "Options.lua"]
+order = ["Locales/enUS.lua", "Locales/frFR.lua", "Data/Factions.lua", "Data/Npcs.lua", "Core.lua", "Prices.lua", "Tooltip.lua", "UI.lua", "Tracker.lua", "Options.lua"]
 for f in order:
     chunk = lua.execute("return function(src, name) return assert(loadstring(src, name)) end")(open(root + "/" + f, encoding="utf-8").read(), "@" + f)
     chunk("ReputationPath", ns)
@@ -117,4 +117,29 @@ ns.RefreshTracker()
 for fid in pairs(ns.FACTIONS) do ns.NextAction(fid); ns.Waypoint((ns.FACTIONS[fid].qm or {})[1] or 0) end
 SlashCmdList["REPUTATIONPATH"]("reset"); SlashCmdList["REPUTATIONPATH"]("aide")
 print("OK", n, "factions parcourues")
+''')
+# Infobulles : un faux GameTooltip qui garde les lignes ajoutées.
+lua.execute(r'''
+local function Tip()
+  local t = { lines = {} }
+  function t:AddLine(a) table.insert(self.lines, a) end
+  function t:AddDoubleLine(a, b) table.insert(self.lines, a .. "  ||  " .. b) end
+  function t:HookScript(n, f) self["_" .. n] = f end
+  function t:IsShown() return true end
+  return t
+end
+ns.db.tooltip = true
+for _, id in ipairs({ 14047, 12840, 20858, 22523, 17124, 8643, 273050, 258771, 2589 }) do
+  local t = Tip()
+  ns.AddTooltipLines(t, { id = id })
+  ns.AddTooltipLines(t, { id = id })  -- deuxième appel : rien en double
+  print("== objet", id, #t.lines, "lignes")
+  for _, l in ipairs(t.lines) do print("   ", l) end
+  if t._OnTooltipCleared then t:_OnTooltipCleared(); assert(t.aipickkLines == nil) end
+end
+local t = Tip(); t.aipickkLines = { reputation = "AutreAddon" }
+ns.AddTooltipLines(t, { id = 14047 }); assert(#t.lines == 0, "ligne en double")
+ns.db.tooltip = false
+local t2 = Tip(); ns.AddTooltipLines(t2, { id = 14047 }); assert(#t2.lines == 0)
+print("Infobulles OK")
 ''')

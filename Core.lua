@@ -461,6 +461,7 @@ local function InitDB()
     if ns.db.classOnly == nil then ns.db.classOnly = true end
     if ns.db.tracker == nil then ns.db.tracker = true end
     if ns.db.hideExalted == nil then ns.db.hideExalted = false end
+    if ns.db.tooltip == nil then ns.db.tooltip = true end
 end
 
 -- Snapshot of this character's reputations, for the Characters page.
@@ -565,6 +566,9 @@ eventFrame:SetScript("OnEvent", function(_, event, arg1, arg2)
     if event == "PLAYER_LOGIN" then
         ns.SortFactions()
         ns.UpdateSkills()
+        if ns.HookTooltips then
+            ns.HookTooltips()
+        end
         C_Timer.After(3, function()
             ns.SaveSnapshot()
             CheckGains()
@@ -645,5 +649,6 @@ ns.OPTIONS = {
             function(v) ns.db.classOnly = v; QueueRefresh() end },
         { "OPT_TRACKER", function() return ns.db.tracker end,
             function(v) ns.db.tracker = v; if ns.UpdateTracker then ns.UpdateTracker() end end },
+        { "OPT_TOOLTIP", function() return ns.db.tooltip end, function(v) ns.db.tooltip = v end },
     },
 }
