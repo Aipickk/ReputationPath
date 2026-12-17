@@ -514,8 +514,9 @@ local function HowBlock(fid, f, target)
                     names[#names + 1] = (ns.NPCS[k.npcs[i]] or { "?" })[1]
                 end
                 local who = table.concat(names, ", ")
-                if #k.npcs > 2 then
-                    who = who .. " " .. string.format(L["HOW_KILL_MORE"], #k.npcs - 2)
+                local more = k.more or (#k.npcs - 2)
+                if more > 0 then
+                    who = who .. " " .. string.format(L["HOW_KILL_MORE"], more)
                 end
                 who = ns.AreaName(k.z) .. " : " .. who
                 local text
@@ -559,6 +560,9 @@ local function RewardSub(r)
     if r.v then
         local name, place = ns.NpcPlace(r.v)
         parts[#parts + 1] = place and string.format(L["REW_FROM"], name, place) or name
+        if r.after then
+            parts[#parts + 1] = L["REW_AFTER_" .. r.after] or L["REW_QUEST"]
+        end
     elseif r.q then
         parts[#parts + 1] = L["REW_QUEST"]
     end

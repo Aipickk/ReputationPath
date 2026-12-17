@@ -88,6 +88,10 @@ L["NOTE_AD_CAULDRON"] = "Plague cauldrons of %s: 25 reputation each time."
 L["NOTE_TB_FLUX"] = "Thorium Point (%s): Incendosaur Scales, Kingsblood, Iron Bars or Heavy Leather, and Coal: 25 reputation."
 L["NOTE_ZG_COINS"] = "Zul'Gurub: three coins of the same set: 25 reputation; a Hakkari Bijou: 150 reputation (Yojamba Isle, %s)."
 L["NOTE_DUNGEON_ITEMS"] = "One-time quests for dungeon items: 300 reputation each."
+L["NOTE_HYJAL_TRASH"] = "%s: the other monsters give 10 to 50 reputation per kill, up to Friendly."
+L["NOTE_HYJAL_RUN"] = "After Friendly, a full %s run gives about 3,250 reputation: 12 runs to go from Friendly to Exalted (11 with the Diplomat Legacy talent)."
+L["NOTE_HYJAL_PROF"] = "Aisarra Nightmeadow (Summit of Eternity inn, 71.0, 51.2): at Friendly, profession quests that give a recipe of your choice (Alchemy: A Useful Concoction, Enchanting: Dust to Dust, Engineering: Choice Ammunition)."
+L["REW_AFTER_96344"] = "after the quest Friendly Advice"
 
 -- Goals
 L["GOALS_HELP"] = "Pin up to 3 factions with the Pin button of a faction. They show here and in the small tracker, and every reputation gain tells you how much is left."

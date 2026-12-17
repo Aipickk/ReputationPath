@@ -4,7 +4,7 @@
 ## Notes: Every WoW Forever reputation in one window: how to climb each faction, how many turn-ins or kills are left, and every reward with its vendor and zone.
 ## Notes-frFR: Toutes les réputations de WoW Forever dans une fenêtre : comment monter chaque faction, combien de rendus ou de monstres il reste, et chaque récompense avec son vendeur et sa zone.
 ## Author: Aipickk
-## Version: 1.1.0
+## Version: 1.2.0
 ## Category: Quests & Leveling
 ## Category-frFR: Quêtes et niveaux
 ## IconTexture: Interface\AddOns\ReputationPath\Media\Logo

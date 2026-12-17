@@ -1595,13 +1595,36 @@ ns.FACTIONS = {
     [2765] = {
         en = "Guardians of Hyjal", fr = "Gardiens d'Hyjal", g = "new",
         new = true,
-        qm = { 255151 },
+        qm = { 255151, 264797 },
+        -- Wowhead guide of 16/12/2026: each Hyjal Summit boss gives 250 up to Exalted (13 bosses).
+        kills = {
+            { rep = 250, z = 16597, lv = "60", npcs = { 249790, 250070 }, more = 11 },
+        },
+        notes = { { k = "HYJAL_TRASH", z = { 16597 } }, { k = "HYJAL_RUN", z = { 16597 } }, { k = "HYJAL_PROF", z = {} } },
         quests = {
             92169, 150, 0, 616, 92833, 150, 0, 616, 93314, 200, 0, 16597, 93521, 50, 0, 616, 93848, 150, 0, 616, 99600, 200, 0, 16597, 99602, 200, 0, 16597, 99670, 150, 0, 616,
         },
         rewards = {
             { id = 274379, st = 7, v = 255151 },
             { id = 274025, st = 8, v = 255151 },
+            { id = 273976, st = 5, v = 264797, skill = 164, after = 96344 },
+            { id = 273980, st = 5, v = 264797, skill = 164, after = 96344 },
+            { id = 273984, st = 5, v = 264797, skill = 164, after = 96344 },
+            { id = 274012, st = 5, v = 264797, skill = 164, after = 96344 },
+            { id = 274016, st = 5, v = 264797, skill = 164, after = 96344 },
+            { id = 273952, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273956, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273960, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273964, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273968, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273996, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 274000, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 274004, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 276542, st = 5, v = 264797, skill = 165, after = 96344 },
+            { id = 273972, st = 5, v = 264797, skill = 197, after = 96344 },
+            { id = 273988, st = 5, v = 264797, skill = 197, after = 96344 },
+            { id = 273992, st = 5, v = 264797, skill = 197, after = 96344 },
+            { id = 274008, st = 5, v = 264797, skill = 197, after = 96344 },
         },
     },
     [2778] = {

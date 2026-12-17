@@ -89,6 +89,10 @@ L["NOTE_AD_CAULDRON"] = "Chaudrons de peste de %s : 25 de réputation à chaque 
 L["NOTE_TB_FLUX"] = "Thorium Point (%s) : écailles d'incendosaure, Sang-royal, barres de fer ou cuir épais, et charbon : 25 de réputation."
 L["NOTE_ZG_COINS"] = "Zul'Gurub : trois pièces d'une même série : 25 de réputation ; un bijou hakkari : 150 de réputation (île de Yojamba, %s)."
 L["NOTE_DUNGEON_ITEMS"] = "Quêtes uniques pour des objets de donjon : 300 de réputation chacune."
+L["NOTE_HYJAL_TRASH"] = "%s : les autres monstres donnent 10 à 50 de réputation chacun, jusqu'à Amical."
+L["NOTE_HYJAL_RUN"] = "Après Amical, un passage complet au %s rapporte environ 3 250 de réputation : 12 passages pour aller d'Amical à Exalté (11 avec le talent Legacy Diplomat)."
+L["NOTE_HYJAL_PROF"] = "Aisarra Nightmeadow (auberge du sommet de l'Éternité, 71.0, 51.2) : à Amical, des quêtes de métier qui donnent une recette au choix (Alchimie : A Useful Concoction, Enchantement : Dust to Dust, Ingénierie : Choice Ammunition)."
+L["REW_AFTER_96344"] = "après la quête Friendly Advice"
 
 -- Objectifs
 L["GOALS_HELP"] = "Épingle jusqu'à 3 factions avec le bouton Épingler d'une faction. Elles s'affichent ici et dans le petit suivi, et chaque gain de réputation te dit ce qu'il reste."

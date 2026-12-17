@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.2.0
+
+English :
+- Guardians of Hyjal, from Wowhead's new guide (16 December 2026): the 13 Hyjal Summit bosses give 250 reputation each up to Exalted, with the kills left to your goal; the other monsters give 10 to 50 up to Friendly; about 12 full runs from Friendly to Exalted (11 with the Diplomat Legacy talent).
+- Guardians of Hyjal rewards: Aisarra Nightmeadow (Summit of Eternity inn, 71.0, 51.2) and her 18 leggings recipes for Blacksmithing, Leatherworking and Tailoring (Friendly, after the quest Friendly Advice), with the profession quests she gives at Friendly.
+- The 8 quests of the faction (1,250 reputation) were already all listed.
+
+Français :
+- Gardiens d'Hyjal, d'après le nouveau guide Wowhead (16 décembre 2026) : les 13 boss du Sommet d'Hyjal donnent 250 de réputation chacun jusqu'à Exalté, avec le nombre de victoires qu'il reste pour ton objectif ; les autres monstres donnent 10 à 50 jusqu'à Amical ; environ 12 passages complets d'Amical à Exalté (11 avec le talent Legacy Diplomat).
+- Récompenses des Gardiens d'Hyjal : Aisarra Nightmeadow (auberge du sommet de l'Éternité, 71.0, 51.2) et ses 18 recettes de jambières pour la Forge, le Travail du cuir et la Couture (Amical, après la quête Friendly Advice), avec les quêtes de métier qu'elle donne à Amical.
+- Les 8 quêtes de la faction (1 250 de réputation) étaient déjà toutes listées.
+
 ## 1.1.0
 
 English :
